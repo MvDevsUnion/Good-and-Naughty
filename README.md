@@ -21,6 +21,10 @@ Companies are listed here if they engage in practices such as:
 ## How to Contribute
 submit a [google forms](https://forms.gle/Enugp8JaQbNdPARy9) and we include the company in the list
 
+You can also open a GitHub issue with the company report template. A maintainer checks the report and logs it in `companies.md` if it meets the criteria above. Do not include personal details about yourself in a public GitHub issue, use the form for anything private.
+
+## Maintainers
+This project is looking for a maintainer to go over incoming reports and log them in this repo. See [MAINTAINERS.md](MAINTAINERS.md) for what the role involves, how to apply, and how reports are checked and logged.
 
 ## How to Contribute (Nerd)
 1. Fork this repo
